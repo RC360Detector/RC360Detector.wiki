@@ -29,6 +29,7 @@ Microcontroller: Atmel ATMEGA8
 Power Source: 9V Battery
 
 Inputs:
+
 1. Sharp GP2Y0A21YK
 
 2. Parallax Continuous Rotation Servo
