@@ -30,10 +30,17 @@ Power Source: 9V Battery
 
 Inputs:
 1. Sharp GP2Y0A21YK
+
 2. Parallax Continuous Rotation Servo
+
 Outputs:
+
 1.	Red LED
+
 2.	Green LED
+
 3.	New Haven LCD
+
 4.	Stretch Goal: SP0256-AL2 Speech IC
+
 5.	Stretch Goal: Limiting power to RC Car, most likely from PWM pulses from microcontroller
