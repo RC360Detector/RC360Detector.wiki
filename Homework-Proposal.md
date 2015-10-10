@@ -2,6 +2,7 @@ Here are the Four main project ideas and their descriptions:
 
 **Shower temp regulator**
 	The project would detect the temperature of a running shower or sink faucet. When the water temperature of the water changes from a desired amount, either due to running out of hot water or drastic changes to hot water pressure, the device will manipulate the faucet controls to keep the temperature constant.
+
 **Nerf Mag Round display**
 	This device would detect the number of darts in a Nerf blaster magazine by detecting the position of the plunger and converting that to a number. The device would display the number on a 7 segment display for the user on the back of the blaster.
 
