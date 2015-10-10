@@ -15,6 +15,7 @@ This project would consist of creating a small PCB that would fit onto a spinnin
 ###**Decision Matrix**
 ![Matrix](https://raw.githubusercontent.com/RC360Detector/RC360Detector/master/decision-matrix-screenshot.png)
 
+[Link to the excel file](https://github.com/RC360Detector/RC360Detector/blob/master/Project%20matrix.ods?raw=true)
 ### **Practicum Proposal**
 
 Project Name: RC360Detector
