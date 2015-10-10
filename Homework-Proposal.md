@@ -1,3 +1,14 @@
+Members of team:
+
+Timothy Nelson
+
+Matt Whiteside
+
+Naser Alshami
+
+Jared Rue
+
+
 Here are the Four main project ideas and their descriptions:
 
 **Shower temp regulator**
