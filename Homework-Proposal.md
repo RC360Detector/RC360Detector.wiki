@@ -40,6 +40,13 @@ The PCB we will be designing will include the microcontroller, distance measurin
 Our stretch goals involve being able to slow the car down to a “non-fatal” speed and broadcasting over a speaker that the car is within range of an object. These are more complicated tasks that may require more expensive ICs that prove to be too expensive to be feasible for the practicum project.
 Microcontroller: Atmel ATMEGA8
 
+This project was selected over our other project options due to our gut feeling
+that the combination of difficulty and “coolness” would be greater than any of the other 
+choices. This actually scored below a pressure sensor that reads out the pressure to an 
+LCD but that project felt too simple for an ECE practicum. The RC 360 Detector, as we 
+are calling it, had better options for inputs and outputs that would more fully utilize our 
+engineering talents.
+
 Power Source: 9V Battery
 
 Inputs:
