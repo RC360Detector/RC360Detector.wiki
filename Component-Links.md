@@ -9,3 +9,11 @@ programming the atmega: https://learn.sparkfun.com/tutorials/pocket-avr-programm
 High Speed continuous rotation Servo documentation: https://www.parallax.com/sites/default/files/downloads/900-00025-High-Speed-CR-Servo-Guide-v1.1.pdf
 
 Duracell battery datasheet: http://ww2.duracell.com/media/en-US/pdf/gtcl/Product_Data_Sheet/NA_DATASHEETS/MN1604_6LR61_US_CT.pdf
+
+Still required:
+
+LDO voltage regulator Battery to Servo:
+
+LDO(maybe) voltage regulator battery to microcontroller:
+
+RGB LED:
