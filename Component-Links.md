@@ -1,4 +1,4 @@
-IR Proximity Sensor: http://www.sharp-world.com/products/device/lineup/data/pdf/datasheet/gp2y0a21yk_e.pdf
+**IR Proximity Sensor:** http://www.sharp-world.com/products/device/lineup/data/pdf/datasheet/gp2y0a21yk_e.pdf
 
 atmega328: http://www.atmel.com/images/atmel-8271-8-bit-avr-microcontroller-atmega48a-48pa-88a-88pa-168a-168pa-328-328p_datasheet_complete.pdf
 
@@ -6,19 +6,17 @@ programming the atmega: https://learn.sparkfun.com/tutorials/pocket-avr-programm
 
 
 
-High Speed Continuous Rotation Servo documentation: https://www.parallax.com/sites/default/files/downloads/900-00025-High-Speed-CR-Servo-Guide-v1.1.pdf
+**High Speed Continuous Rotation Servo documentation:** https://www.parallax.com/sites/default/files/downloads/900-00025-High-Speed-CR-Servo-Guide-v1.1.pdf
 
 Duracell battery datasheet: http://ww2.duracell.com/media/en-US/pdf/gtcl/Product_Data_Sheet/NA_DATASHEETS/MN1604_6LR61_US_CT.pdf
 
-Still required:
-
-LDO voltage regulator Battery to Servo:
+**LDO voltage regulator Battery to Servo:**
 
 http://www.st.com/web/en/resource/technical/document/datasheet/CD00000546.pdf
 
 http://www.digikey.com/product-detail/en/LF60CDT-TR/497-15653-1-ND/5253745
 
-Voltage regulator battery to microcontroller:
+**Voltage regulator battery to microcontroller:**
 
 http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/CD00000544.pdf
 
