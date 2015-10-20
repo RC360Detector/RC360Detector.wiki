@@ -14,6 +14,10 @@ Still required:
 
 LDO voltage regulator Battery to Servo:
 
+http://www.st.com/web/en/resource/technical/document/datasheet/CD00000546.pdf
+
+http://www.digikey.com/product-detail/en/LF60CDT-TR/497-15653-1-ND/5253745
+
 Voltage regulator battery to microcontroller:
 
 http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/CD00000544.pdf
