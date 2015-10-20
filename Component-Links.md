@@ -19,3 +19,5 @@ http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datashe
 http://www.digikey.com/product-detail/en/LD1117S50TR/497-6447-1-ND/1865475
 
 RGB LED:
+
+Buzzer: http://www.cui.com/product/resource/cmt-1102-smt.pdf
