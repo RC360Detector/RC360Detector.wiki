@@ -14,6 +14,10 @@ Still required:
 
 LDO voltage regulator Battery to Servo:
 
-LDO(maybe not) voltage regulator battery to microcontroller:
+Voltage regulator battery to microcontroller:
+
+http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/CD00000544.pdf
+
+http://www.digikey.com/product-detail/en/LD1117S50TR/497-6447-1-ND/1865475
 
 RGB LED:
