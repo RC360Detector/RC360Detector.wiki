@@ -18,6 +18,7 @@ Servo connector: http://www.digikey.com/product-detail/en/M20-9990546/952-2268-N
 http://www.digikey.com/product-detail/en/LF60CDT-TR/497-15653-1-ND/5253745
 
 **Voltage regulator battery to microcontroller:**
+
 http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/CD00000544.pdf
 
 http://www.digikey.com/product-detail/en/LD1117S50TR/497-6447-1-ND/1865475
