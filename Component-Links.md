@@ -24,3 +24,19 @@ RGB LED:
 Buzzer: http://www.cui.com/product/resource/cmt-1102-smt.pdf
 
 http://www.digikey.com/product-detail/en/CMT-1102-SMT-TR/102-1264-1-ND/610972
+
+**1u capacitor**
+
+http://www.digikey.com/product-detail/en/CL21B105KAFNNNE/1276-1066-2-ND/3886724
+
+**.1u capacitor**
+
+http://www.digikey.com/product-detail/en/CL21F104ZBCNNNC/1276-1007-1-ND/3889093
+
+**10u capacitor**
+
+http://www.digikey.com/product-detail/en/GRM21BR61E106KA73L/490-5523-1-ND/2334919
+
+**10k resistor**
+
+http://www.digikey.com/product-detail/en/ERJ-P06J103V/P10KADCT-ND/525438
