@@ -13,15 +13,11 @@ Servo connector: http://www.digikey.com/product-detail/en/M20-9990546/952-2268-N
 
 **Duracell battery datasheet:** http://ww2.duracell.com/media/en-US/pdf/gtcl/Product_Data_Sheet/NA_DATASHEETS/MN1604_6LR61_US_CT.pdf
 
-**LDO voltage regulator Battery to Servo:** http://www.st.com/web/en/resource/technical/document/datasheet/CD00000546.pdf
-
-http://www.digikey.com/product-detail/en/LF60CDT-TR/497-15653-1-ND/5253745
-
 **Voltage regulator battery to microcontroller:**
 
-http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/CD00000544.pdf
+http://www.ti.com/lit/ds/symlink/lm317m.pdf
 
-http://www.digikey.com/product-detail/en/LD1117S50TR/497-6447-1-ND/1865475
+http://www.digikey.com/product-detail/en/LM317MDCYR/296-12631-1-ND/454186
 
 RGB LED:
 
