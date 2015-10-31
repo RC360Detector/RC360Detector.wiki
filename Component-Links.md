@@ -19,6 +19,10 @@ http://www.ti.com/lit/ds/symlink/lm317m.pdf
 
 http://www.digikey.com/product-detail/en/LM317MDCYR/296-12631-1-ND/454186
 
+**Servo pushbutton**
+
+http://www.digikey.com/product-detail/en/PR141C1000-116/EG4698-ND/2116177
+
 RGB LED:
 
 Buzzer: http://www.cui.com/product/resource/cmt-1102-smt.pdf
