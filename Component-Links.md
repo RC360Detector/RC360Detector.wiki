@@ -44,3 +44,7 @@ http://www.digikey.com/product-detail/en/GRM21BR61E106KA73L/490-5523-1-ND/233491
 **10k resistor**
 
 http://www.digikey.com/product-detail/en/ERJ-P06J103V/P10KADCT-ND/525438
+
+**DPST Power Switch**
+
+http://www.digikey.com/product-detail/en/LRA32H2FBBNN/CH770-ND/446036
