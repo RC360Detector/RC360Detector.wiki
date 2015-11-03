@@ -28,7 +28,13 @@ http://www.digikey.com/product-detail/en/LM317MDCYR/296-12631-1-ND/454186
 
 http://www.digikey.com/product-detail/en/PR141C1000-116/EG4698-ND/2116177
 
-RGB LED:
+Blue LED:
+
+http://www.digikey.com/product-detail/en/LTST-C171TBKT/160-1645-1-ND/573585
+
+Green LED:
+
+Red LED:
 
 Buzzer: 
 
