@@ -6,8 +6,13 @@ Proximity sensor connector: http://www.digikey.com/product-detail/en/S3B-PH-K-S(
 
 programming the atmega: https://learn.sparkfun.com/tutorials/pocket-avr-programmer-hookup-guide
 
+**LCD display**
 
-**High Speed Continuous Rotation Servo documentation:** https://www.parallax.com/sites/default/files/downloads/900-00025-High-Speed-CR-Servo-Guide-v1.1.pdf
+http://www.newhavendisplay.com/specs/NHD-C0220BiZ-FSW-FBW-3V3M.pdf
+
+**High Speed Continuous Rotation Servo documentation:** 
+
+https://www.parallax.com/sites/default/files/downloads/900-00025-High-Speed-CR-Servo-Guide-v1.1.pdf
 
 Servo connector: http://www.digikey.com/product-detail/en/M20-9990546/952-2268-ND/3728232
 
