@@ -9,6 +9,7 @@ Assignment 2: [project specification](https://github.com/RC360Detector/RC360Dete
 Assignment 3: [Draft Schematic]
 (https://github.com/RC360Detector/RC360Detector/blob/master/T08_rc360detector.sch)
 
-Assignment 4: Project Schedule
-[pdf](https://github.com/RC360Detector/RC360Detector/blob/master/Project_Schedule_T08_Task_View.pdf)
-[Microsoft Project File]: (https://github.com/RC360Detector/RC360Detector/blob/master/Project_Schedule_T08.mpp)
+Assignment 4: Project Schedule 
+
+1. [pdf](https://github.com/RC360Detector/RC360Detector/blob/master/Project_Schedule_T08_Task_View.pdf)
+2. [Microsoft Project File](https://github.com/RC360Detector/RC360Detector/blob/master/Project_Schedule_T08.mpp)
