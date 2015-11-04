@@ -10,6 +10,6 @@ Assignment 3: [Draft Schematic]
 (https://github.com/RC360Detector/RC360Detector/blob/master/T08_rc360detector.sch)
 
 Assignment 4: Project Schedule 
-  1. [Gantt Chart PDF](https://github.com/RC360Detector/RC360Detector/blob/master/Project_Schedule_T08_Gantt_view_T08.pdf)
-  2. [Task View PDF](https://github.com/RC360Detector/RC360Detector/blob/master/Project_Schedule_T08_Task_View.pdf)
-  3. [Microsoft Project File](https://github.com/RC360Detector/RC360Detector/blob/master/Project_Schedule_T08.mpp)
+  a. [Gantt Chart PDF](https://github.com/RC360Detector/RC360Detector/blob/master/Project_Schedule_T08_Gantt_view_T08.pdf)
+  b. [Task View PDF](https://github.com/RC360Detector/RC360Detector/blob/master/Project_Schedule_T08_Task_View.pdf)
+  c. [Microsoft Project File](https://github.com/RC360Detector/RC360Detector/blob/master/Project_Schedule_T08.mpp)
