@@ -11,5 +11,5 @@ Assignment 3: [Draft Schematic]
 
 Assignment 4: Project Schedule 
 
-1. [pdf](https://github.com/RC360Detector/RC360Detector/blob/master/Project_Schedule_T08_Task_View.pdf)
-2. [Microsoft Project File](https://github.com/RC360Detector/RC360Detector/blob/master/Project_Schedule_T08.mpp)
+  1. [pdf](https://github.com/RC360Detector/RC360Detector/blob/master/Project_Schedule_T08_Task_View.pdf)
+  2. [Microsoft Project File](https://github.com/RC360Detector/RC360Detector/blob/master/Project_Schedule_T08.mpp)
