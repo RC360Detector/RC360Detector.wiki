@@ -14,6 +14,10 @@ http://www.newhavendisplay.com/specs/NHD-C0220BiZ-FSW-FBW-3V3M.pdf
 
 https://www.parallax.com/sites/default/files/downloads/900-00025-High-Speed-CR-Servo-Guide-v1.1.pdf
 
+**3 pin header**
+
+http://www.digikey.com/product-detail/en/PEC03SAAN/S1012E-03-ND/859156
+
 Servo connector: http://www.digikey.com/product-detail/en/M20-9990546/952-2268-ND/3728232
 
 **Duracell battery datasheet:** http://ww2.duracell.com/media/en-US/pdf/gtcl/Product_Data_Sheet/NA_DATASHEETS/MN1604_6LR61_US_CT.pdf
