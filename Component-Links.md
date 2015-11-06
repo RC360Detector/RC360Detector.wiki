@@ -64,6 +64,14 @@ http://www.digikey.com/product-detail/en/ERJ-P06J103V/P10KADCT-ND/525438
 
 http://www.digikey.com/product-detail/en/ESR10EZPJ472/RHM4.7KKCT-ND/1763028
 
+**1.1k Resistor**
+
+http://www.digikey.com/product-detail/en/ESR10EZPF1101/RHM1.10KAECT-ND/1983808
+
+**720 Resistor**
+
+http://www.digikey.com/product-detail/en/2176092-5/A110529CT-ND/4034884
+
 **240 Resistor**
 
 http://www.digikey.com/product-detail/en/ERJ-P06J241V/P240ADCT-ND/525482
