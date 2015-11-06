@@ -60,6 +60,10 @@ http://www.digikey.com/product-detail/en/GRM21BR61E106KA73L/490-5523-1-ND/233491
 
 http://www.digikey.com/product-detail/en/ERJ-P06J103V/P10KADCT-ND/525438
 
+**240 Resistor**
+
+http://www.digikey.com/product-detail/en/ERJ-P06J241V/P240ADCT-ND/525482
+
 **0 Ohm Resistor**
 
 http://www.digikey.com/product-detail/en/CRCW08050000Z0EAHP/541-0.0TBCT-ND/2222831
