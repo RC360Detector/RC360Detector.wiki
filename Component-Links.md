@@ -36,7 +36,7 @@ Green LED:
 
 Red LED:
 
-Buzzer: 
+**Buzzer:** 
 
 http://www.digikey.com/product-detail/en/CX-0905C/102-1285-ND/671241
 
