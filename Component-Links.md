@@ -59,3 +59,6 @@ http://www.digikey.com/product-detail/en/ERJ-P06J103V/P10KADCT-ND/525438
 **DPST Power Switch**
 
 http://www.digikey.com/product-detail/en/LRA32H2FBBNN/CH770-ND/446036
+
+**Jumper block**
+http://www.digikey.com/product-detail/en/969102-0000-DA/3M9580-ND/2071621
