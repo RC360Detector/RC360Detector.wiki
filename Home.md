@@ -13,3 +13,6 @@ Assignment 4: Project Schedule
   * [Gantt Chart PDF](https://github.com/RC360Detector/RC360Detector/blob/master/Project_Schedule_T08_Gantt_view_T08.pdf)
   * [Task View PDF](https://github.com/RC360Detector/RC360Detector/blob/master/Project_Schedule_T08_Task_View.pdf)
   * [Microsoft Project File](https://github.com/RC360Detector/RC360Detector/blob/master/Project_Schedule_T08.mpp)
+
+
+Assignment 5: [Board Layout](https://github.com/RC360Detector/RC360Detector/blob/master/T08_rc360detector_alt.brd)
