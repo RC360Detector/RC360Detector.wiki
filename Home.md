@@ -18,7 +18,7 @@ Assignment 4: Project Schedule
 [Board Layout](https://github.com/RC360Detector/RC360Detector/blob/master/T08_rc360detector_alt.brd)
 
 Assignment 5: System Modeling
- * [Level 0 Block Diagram (Whole System)]()
+ * [Level 0 Block Diagram (Whole System)](https://github.com/RC360Detector/RC360Detector/blob/master/system-modeling/level-zero-block-diagram.pdf)
  * [Level 1 Block Diagram (Whole System)](https://github.com/RC360Detector/RC360Detector/blob/master/system-modeling/level-1.pdf)
- * [Level 0: Power Subsystem](https://github.com/RC360Detector/RC360Detector/blob/master/system-modeling/power-subsystem.pdf)
+   * [Level 0: Power Subsystem](https://github.com/RC360Detector/RC360Detector/blob/master/system-modeling/power-subsystem.pdf)
  * 
