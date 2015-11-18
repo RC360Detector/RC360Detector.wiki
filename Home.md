@@ -20,7 +20,6 @@ Assignment 4: Project Schedule
 Assignment 5: System Modeling
  * [Level 0 Block Diagram (Whole System)](https://github.com/RC360Detector/RC360Detector/blob/master/system-modeling/level-zero-block-diagram.pdf)
  * [Level 1 Block Diagram (Whole System)](https://github.com/RC360Detector/RC360Detector/blob/master/system-modeling/level-1.pdf)
-   * [Level 0: Software Subsystem](https://github.com/RC360Detector/RC360Detector/blob/master/system-modeling/state-diagram.pdf)
    * [Level 0: Sensing/Warning Subsystem](https://github.com/RC360Detector/RC360Detector/blob/master/system-modeling/sensing-subsystem.pdf)
    * [Level 0: Servo Motor Subsystem](https://github.com/RC360Detector/RC360Detector/blob/master/system-modeling/motor-subsystem.pdf)
    * [Level 0: Power Subsystem](https://github.com/RC360Detector/RC360Detector/blob/master/system-modeling/power-subsystem.pdf)
