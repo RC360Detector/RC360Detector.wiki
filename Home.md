@@ -25,3 +25,10 @@ Assignment 5: System Modeling
    * [Level 0: Power Subsystem](https://github.com/RC360Detector/RC360Detector/blob/master/system-modeling/power-subsystem.pdf)
  * [UML Physical View](https://github.com/RC360Detector/RC360Detector/blob/master/system-modeling/physical-view.pdf)
  * [UML State Machine View](https://github.com/RC360Detector/RC360Detector/blob/master/system-modeling/state-diagram.pdf) 
+
+Assignment 6: Test Plan
+ * [Overview](https://github.com/RC360Detector/RC360Detector/blob/master/test-plan/test-plan-overview.pdf)
+ * [PCB/Hardware](https://github.com/RC360Detector/RC360Detector/blob/master/test-plan/Test-plan-PCB.pdf)
+ * [Servo Control](https://github.com/RC360Detector/RC360Detector/blob/master/test-plan/Test-plan-servo-control.pdf)
+ * [Proximity Sensor](https://github.com/RC360Detector/RC360Detector/blob/master/test-plan/test-plan-proximity-sensor.pdf)
+ * [Motor performance](https://github.com/RC360Detector/RC360Detector/blob/master/test-plan/test-plan-motor.pdf)
