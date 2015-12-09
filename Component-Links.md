@@ -70,7 +70,7 @@ http://www.digikey.com/product-detail/en/ESR10EZPJ472/RHM4.7KKCT-ND/1763028
 
 http://www.digikey.com/product-detail/en/ESR10EZPF1101/RHM1.10KAECT-ND/1983808
 
-**720 Resistor**
+**715 Resistor**
 
 http://www.digikey.com/product-detail/en/2176092-5/A110529CT-ND/4034884
 
