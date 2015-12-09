@@ -6,6 +6,8 @@ Proximity sensor connector: http://www.digikey.com/product-detail/en/S3B-PH-K-S(
 
 programming the atmega: https://learn.sparkfun.com/tutorials/pocket-avr-programmer-hookup-guide
 
+http://www.digikey.com/product-detail/en/ATMEGA328P-PU/ATMEGA328P-PU-ND/1914589
+
 **LCD display**
 
 http://www.newhavendisplay.com/specs/NHD-C0220BiZ-FSW-FBW-3V3M.pdf
