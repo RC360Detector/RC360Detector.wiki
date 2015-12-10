@@ -88,3 +88,7 @@ http://www.digikey.com/product-detail/en/LRA32H2FBBNN/CH770-ND/446036
 
 **Jumper block**
 http://www.digikey.com/product-detail/en/969102-0000-DA/3M9580-ND/2071621
+
+**Red LED**
+
+http://www.digikey.com/product-detail/en/C503B-RCN-CW0Z0AA1/C503B-RCN-CW0Z0AA1-ND/1922930
