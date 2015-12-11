@@ -32,3 +32,7 @@ Assignment 6: Test Plan
  * [Servo Control](https://github.com/RC360Detector/RC360Detector/blob/master/test-plan/Test-plan-servo-control.pdf)
  * [Proximity Sensor](https://github.com/RC360Detector/RC360Detector/blob/master/test-plan/test-plan-proximity-sensor.pdf)
  * [Motor performance](https://github.com/RC360Detector/RC360Detector/blob/master/test-plan/test-plan-motor.pdf)
+
+Final Project Presentation
+* [ppt](https://github.com/RC360Detector/RC360Detector/blob/master/T08%20-%20Presentation.ppt)
+* [pdf](https://github.com/RC360Detector/RC360Detector/blob/master/T08%20-%20Presentation.pdf)
